@@ -9,21 +9,21 @@
 
 1. install docker: [https://docs.docker.com/get-docker/](https://docs.docker.com/get-docker/)
 2. install scoop:
-  1. `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`
-  2. `irm get.scoop.sh | iex`
+   1. `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser`
+   2. `irm get.scoop.sh | iex`
 3. install Supabase CLI
-  1. `scoop bucket add supabase https://github.com/supabase/scoop-bucket.git`
-  2. `scoop install supabase`
+   1. `scoop bucket add supabase https://github.com/supabase/scoop-bucket.git`
+   2. `scoop install supabase`
 4. Login to Supabase:
-  1. Create an account at [https://app.supabase.com/](https://app.supabase.com/)
-  2. Create Access Token at [https://app.supabase.com/account/tokens](https://app.supabase.com/account/tokens)
-  3. _**Important**_ Copy token before moving on!!
-  4. `supabase login` (paste Access Token when prompted from previous step)
+   1. Create an account at [https://app.supabase.com/](https://app.supabase.com/)
+   2. Create Access Token at [https://app.supabase.com/account/tokens](https://app.supabase.com/account/tokens)
+   3. _**Important**_ Copy token before moving on!!
+   4. `supabase login` (paste Access Token when prompted from previous step)
 5. Start Supbase local
-  1. create directory `mkdir recipes-database` (you can name it whatever you want, but recipes-database makes the most sense to me)
-  2. cd into project `cd recipes-database`
-  3. init: `supbase init`
-  4. start: `supabase start`
+   1. create directory `mkdir recipes-database` (you can name it whatever you want, but recipes-database makes the most sense to me)
+   2. cd into project `cd recipes-database`
+   3. init: `supbase init`
+   4. start: `supabase start`
   
 Note: after last command run, it will print out environment configuration variables required for the Config section below.
   
