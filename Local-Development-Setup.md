@@ -3,7 +3,7 @@
 1. create a directory for the projects: `mkdir recipes`
 2. cd into new directory: `cd recipes`
 3. clone web: `git clone https://github.com/Summer-Coding/recipes-web.git`
-4. clone server: `https://github.com/Summer-Coding/recipes-server.git`
+4. clone server: `git clone https://github.com/Summer-Coding/recipes-server.git`
 
 ## Setup Database
 
