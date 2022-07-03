@@ -212,11 +212,6 @@ if (true) {
 }
 ```
 
-```javascript
-let str = 'Hello';
-str + `${str} world!`;
-```
-
 </details>
 
 ### Console statements
