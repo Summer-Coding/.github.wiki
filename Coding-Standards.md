@@ -12,13 +12,13 @@ These are the standards that everything in TypeScript, JavaScript, React, and Ne
 
 Prefer single quotation marks over double quotation marks. This is the most common preference of JavaScript/TypeScript developers.
 
-Incorrect usage:
+❌ Incorrect usage:
 
 `const str = "hello world!"`
 
 `const heSaid = "He said 'hi!'"`
 
-Correct usage:
+✔️ Correct usage:
 
 `const str = 'hello world!'`
 
@@ -30,7 +30,7 @@ Correct usage:
 
 Arrays/lists split over separate lines will have a comma on every line (including the last line).
 
-Incorrect Usage:
+❌ Incorrect Usage:
 
 ```javascript
 const func = (
@@ -53,7 +53,7 @@ const obj = {
 };
 ```
 
-Correct Usage:
+✔️ Correct Usage:
 
 ```javascript
 const func = (
@@ -75,3 +75,17 @@ const obj = {
   prop2,
 };
 ```
+
+### Semi
+
+Always prefer using semi colons wherever possible.
+
+❌ Incorrect Usage:
+
+`const obj = { name: 'Name' }`
+`const func = () => { console.log('hi!') }`
+
+✔️ Correct Usage:
+
+`const obj = { name: 'Name' };`
+`const func = () => { console.log('hi!'); };`
