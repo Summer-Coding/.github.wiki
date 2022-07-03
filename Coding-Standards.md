@@ -181,7 +181,43 @@ let str = 'Hello';
 str + `${str} world!`;
 ```
 
-</details
+</details>
+
+### Brackets for Code Blocks
+
+Use brackets for code blocks except HTML only react components or single line function returns. This helps with readability and, if a future editor has to come back to add lines to your code block, the brackets are already there.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```javascript
+if (true) console.log('true');
+```
+
+```javascript
+if (true) 
+  console.log('true');
+```
+
+✔️ Correct Usage:
+
+```javascript
+
+if (true) {
+  console.log('true');
+  // now it's easier to add lines to this in the future.
+}
+```
+
+```javascript
+let str = 'Hello';
+str + `${str} world!`;
+```
+
+</details>
 
 ### Console statements
 
@@ -524,6 +560,38 @@ export class CalculatorService {
 @Injectable()
 export class CalculatorService {
   add = (a: number, b: number): number => a + b;
+}
+```
+
+</details>
+
+### Conditional Not Null Checks
+
+Always use `!!` to check for not null checks in a conditional statement (if, else if, while, etc.). This is to avoid other truthy values, such as 1, `true`, etc.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```typescript
+let user: any;
+user = 1;
+
+if (user) {
+  ...
+}
+```
+
+✔️ Correct Usage:
+
+``` typescript
+let user: any;
+user = 1;
+
+if (!!user) {
+  ...
 }
 ```
 
