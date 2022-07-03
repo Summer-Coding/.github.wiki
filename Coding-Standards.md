@@ -89,3 +89,15 @@ Always prefer using semi colons wherever possible.
 
 `const obj = { name: 'Name' };`
 `const func = () => { console.log('hi!'); };`
+
+### Arrow Parentheses
+
+Prefer using arrow parentheses, even when unnecessary.
+
+❌ Incorrect Usage:
+
+`const func = (res => { console.log(res) }; );`
+
+Correct Usage:
+
+✔️ `const func = ((res) => { console.log(res) }; );`
