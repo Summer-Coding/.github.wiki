@@ -14,6 +14,7 @@ Prefer single quotation marks over double quotation marks. This is the most comm
 
 <details>
 <summary>Usage</summary>
+<br />
 
 ❌ Incorrect usage:
 
@@ -37,6 +38,7 @@ Arrays/lists/object properties split over separate lines will have a comma on ev
 
 <details>
 <summary>Usage</summary>
+<br />
 
 ❌ Incorrect Usage:
 
@@ -92,6 +94,7 @@ Always prefer using semi colons wherever possible. Removing colons can sometimes
 
 <details>
 <summary>Usage</summary>
+<br />
 
 ❌ Incorrect Usage:
 
@@ -109,6 +112,7 @@ Always prefer using semi colons wherever possible. Removing colons can sometimes
 
 <details>
 <summary>Usage</summary>
+<br />
 
 Prefer using arrow parentheses, even when unnecessary. This keeps all arrow parentheses looking the same across the board.
 
@@ -128,6 +132,7 @@ Tab width in all projects is 2 spaces. This keeps nested code blocks closer to t
 
 <details>
 <summary>Usage</summary>
+<br />
 
 ❌ Incorrect Usage:
 
