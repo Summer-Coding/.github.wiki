@@ -28,7 +28,7 @@ Prefer single quotation marks over double quotation marks. This is the most comm
 
 ### Trailing Comma
 
-Arrays/lists split over separate lines will have a comma on every line (including the last line).
+Arrays/lists/object properties split over separate lines will have a comma on every line (including the last line). This allows any later edits done to arrays, lists, and object properties to be done without looking for a missing comma.
 
 ❌ Incorrect Usage:
 
@@ -78,7 +78,7 @@ const obj = {
 
 ### Semi
 
-Always prefer using semi colons wherever possible.
+Always prefer using semi colons wherever possible. Removing colons can sometimes have unintended and extremely difficult to debug errors/issues.
 
 ❌ Incorrect Usage:
 
@@ -92,7 +92,7 @@ Always prefer using semi colons wherever possible.
 
 ### Arrow Parentheses
 
-Prefer using arrow parentheses, even when unnecessary.
+Prefer using arrow parentheses, even when unnecessary. This keeps all arrow parentheses looking the same across the board.
 
 ❌ Incorrect Usage:
 
@@ -104,7 +104,7 @@ Prefer using arrow parentheses, even when unnecessary.
 
 ### Tab Width
 
-Tab width in all projects is 2 spaces
+Tab width in all projects is 2 spaces. This keeps nested code blocks closer to the left, which makes code easier to read on smaller screens.
 
 ❌ Incorrect Usage:
 
