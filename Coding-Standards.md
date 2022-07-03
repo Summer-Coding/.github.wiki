@@ -366,3 +366,87 @@ const HelloWorld = () => (
 ```
 
 </details>
+
+### Import ordering
+
+Imports should follow the following order:
+
+1. imports from react
+1. imports from any other react-created library in alphabetical order by library name
+1. imports from 3rd party libraries in alphabetical order by library name
+1. imports from internal project in alphabetical order by folder name, then file name
+
+This allows for developers to easily find any library or file import quickly and easily.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```javascript
+import cn from 'classnames'; // should import react first
+import React from 'react';
+
+...
+```
+
+```javascript
+import React from 'react';
+import { HelloWorld } from '../HelloWorld'; // 3rd party classnames should come before internal folder HelloWorld
+import cn from 'classnames';
+
+...
+```
+
+```javascript
+import React from 'react';
+import cn from 'classnames';
+import { Router } from 'react-router-dom'; // this should come before classnames import
+
+...
+```
+
+```javascript
+import React from 'react';
+import cn from 'classnames';
+import * from 'alphabetical'; // this should come before classnames => alphabetical order
+
+...
+```
+
+```javascript
+import React from 'react';
+import { AddFunction } from '../lib/Add';
+import HelloWorld from '../components/HelloWorld'; // components folder comes before lib alphabetically
+
+...
+```
+
+```javascript
+import React from 'react';
+import HelloWorld from '../HelloWorld';
+import AddComponent from '../Add'; // Add component comes before HelloWorld alphabetically
+
+...
+```
+
+✔️ Correct Usage:
+
+``` javascript
+import React from 'react';
+import { Router } from 'react-router-dom';
+import cn from 'classnames';
+import { Button } from 'reactstrap'; // reactstrap is not made by react teams.
+import { AddFunction } from '../lib/Add';
+import AddComponent from '../components/Add';
+import HelloWorld from '../components/HelloWorld';
+
+...
+```
+
+</details>
+
+## Nest.js standards
+
+The following standards are specific to Nest.js applications.
