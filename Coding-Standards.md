@@ -749,3 +749,80 @@ if (!!user) {
 ```
 
 </details>
+
+
+
+### Import ordering
+
+Imports should follow the following order:
+
+1. imports from any nest-created library in alphabetical order by library name
+1. imports from 3rd party libraries in alphabetical order by library name
+1. imports from internal project in alphabetical order by folder name, then file name
+
+This allows for developers to easily find any library or file import quickly and easily.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```typescript
+import { PrismaClient } from '@prisma/client'; // should import from nest first
+import { Injectable } from '@nestjs/common';
+
+...
+```
+
+```typescript
+import { NestFactory } from '@nestjs/core'; // '@nestjs/common' comes before '@nestjs/core' alphabetically
+import { Injectable } from '@nestjs/common';
+
+...
+```
+
+```typescript
+import { Injectable } from '@nestjs/common';
+import { SupabaseClient } from '@supabase/supabase-js';
+import { PrismaClient } from '@prisma/client'; // this should come before supabase => alphabetical order
+
+...
+```
+
+```typescript
+import { Injectable } from '@nestjs/common';
+import { SetAdminDto, UserProfileListItemDto } from './dtos'; // this should come after all 3rd party library imports
+import { PrismaClient } from '@prisma/client';
+import { SupabaseClient } from '@supabase/supabase-js';
+
+...
+```
+
+```typescript
+import { UserProfileListItemDto, SetAdminDto} from './dtos';  // imports are in incorrect order
+```
+
+```typescript
+import { Injectable } from '@nestjs/common';
+import { PrismaClient } from '@prisma/client';
+import { SupabaseClient } from '@supabase/supabase-js';
+import { SetAdminDto, UserProfileListItemDto } from './dtos';
+import { CurrentUser } from './decorators'; // this should come before dtos => alphabetical ordering
+
+...
+```
+
+✔️ Correct Usage:
+
+```typescript
+import { Injectable } from '@nestjs/common';
+import { PrismaClient } from '@prisma/client';
+import { SupabaseClient } from '@supabase/supabase-js';
+import { CurrentUser } from './decorators'; // this should come before dtos => alphabetical ordering
+import { SetAdminDto, UserProfileListItemDto } from './dtos';
+
+...
+```
+
+</details>
