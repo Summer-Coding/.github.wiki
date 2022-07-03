@@ -253,3 +253,40 @@ const add = (a, b) => { return a + b; };
 ```
 
 </details>
+
+### Component naming
+
+Component names should be in `PascalCase`. Files should also be in `PascalCase`.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```javascript
+const helloWorld = () => (
+  <p>Hello world!</p>
+)
+```
+
+```javascript
+// file name = helloWorld.jsx <= file name should be pascal
+
+const HelloWorld = () => (
+  <p>Hello world!</p>
+)
+```
+
+✔️ Correct Usage:
+``` javascript
+// file name is also HellWorld.jsx
+
+import React from 'react';
+
+const HelloWorld = () => (
+  <p>Hello world!</p>
+)
+```
+
+</details>
