@@ -265,35 +265,26 @@ React component file names should be in PascalCase, be named after the component
 ❌ Incorrect Usage:
 
 ```
-src
-|
-|--components
-|  |
-|  |--HelloWorld
-|  |  |  HelloWorld.js // must be jsx
-|  |  |  index.js
+├── src
+│   ├── components
+│   │   ├── HelloWorld.js // must be jsx extension
+│   │   ├── index.js
 ```
 
 ```
-src
-|
-|--components
-|  |
-|  |--HelloWorld
-|  |  |  helloWorld.jsx // must be PascalCase
-|  |  |  index.js
+├── src
+│   ├── components
+│   │   ├── helloWorld.jsx // must be Pascal Case
+│   │   ├── index.js
 ```
 
 ✔️ Correct Usage:
 
 ```
-src
-|
-|--components
-|  |
-|  |--HelloWorld
-|  |  |  HelloWorld.jsx
-|  |  |  index.js
+├── src
+│   ├── components
+│   │   ├── HelloWorld.jsx
+│   │   ├── index.js
 ```
 
 </details>
