@@ -25,3 +25,53 @@ Correct usage:
 `const heSaid = 'He said "hi!"'`
 
 ```const backTicks = `He said ${str}` ```
+
+### Trailing Comma
+
+Arrays/lists split over separate lines will have a comma on every line (including the last line).
+
+Incorrect Usage:
+
+```javascript
+const func = (
+  param1,
+  param2
+) {...}
+```
+
+```javascript
+const arr = [
+  item1,
+  item2
+];
+```
+
+```javascript
+const obj = {
+  prop1,
+  prop2
+};
+```
+
+Correct Usage:
+
+```javascript
+const func = (
+  param1,
+  param2,
+) {...}
+```
+
+```javascript
+const arr = [
+  item1,
+  item2,
+];
+```
+
+```javascript
+const obj = {
+  prop1,
+  prop2,
+};
+```
