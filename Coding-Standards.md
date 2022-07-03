@@ -291,7 +291,7 @@ React component file names should be in PascalCase, be named after the component
 
 ### Component naming
 
-Component names should be in `PascalCase`. Files should also be in `PascalCase`.
+Component names should be in `PascalCase` and be the same as the file name without the extension.
 
 <details>
 <summary>Usage</summary>
