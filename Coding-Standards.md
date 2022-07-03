@@ -98,6 +98,26 @@ Prefer using arrow parentheses, even when unnecessary.
 
 `const func = (res => { console.log(res) }; );`
 
-Correct Usage:
+✔️ Correct Usage:
 
-✔️ `const func = ((res) => { console.log(res) }; );`
+`const func = ((res) => { console.log(res) }; );`
+
+### Tab Width
+
+Tab width in all projects is 2 spaces
+
+❌ Incorrect Usage:
+
+```javascript
+const func = () => {
+    console.log('hi!');
+};
+```
+
+✔️ Correct Usage:
+
+```javascript
+const func = () => {
+  console.log('hi!');
+};
+```
