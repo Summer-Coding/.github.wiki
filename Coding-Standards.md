@@ -254,6 +254,50 @@ const add = (a, b) => { return a + b; };
 
 </details>
 
+### Component File Naming
+
+React component file names should be in PascalCase, be named after the component, and have a file extension of `.jsx`.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```
+src
+|
+|--components
+|  |
+|  |--HelloWorld
+|  |  |  HelloWorld.js // must be jsx
+|  |  |  index.js
+```
+
+```
+src
+|
+|--components
+|  |
+|  |--HelloWorld
+|  |  |  helloWorld.jsx // must be PascalCase
+|  |  |  index.js
+```
+
+✔️ Correct Usage:
+
+```
+src
+|
+|--components
+|  |
+|  |--HelloWorld
+|  |  |  HelloWorld.jsx
+|  |  |  index.js
+```
+
+</details>
+
 ### Component naming
 
 Component names should be in `PascalCase`. Files should also be in `PascalCase`.
