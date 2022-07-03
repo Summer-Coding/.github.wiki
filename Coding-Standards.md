@@ -214,6 +214,120 @@ if (true) {
 
 </details>
 
+### Opening Brace on same line
+
+Curly braces should always open on the same line as preceding code. See usage for more.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```javascript
+if (true) 
+{
+  console.log('true');
+}
+```
+
+✔️ Correct Usage:
+
+```javascript
+
+if (true) {
+  console.log('true');
+}
+```
+
+</details>
+
+
+
+### Catch, Finally, Else, Else if on same line as closing brace
+
+`catch`, `finally`, `else`, and `else if` statements should always be on the same line as the previous closing brace. See usage for more information.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```javascript
+if (true) {
+  console.log('true');
+} else {
+  console.log('false');
+}
+```
+
+```javascript
+if (true && str.length > 1) {
+  console.log('true');
+} else if (true && str.length === 1) {
+  console.log('false');
+}
+```
+
+```javascript
+try {
+  const response = await axios.get('/?id=example');
+  ...
+} catch {
+  console.log('failed');
+}
+```
+
+```javascript
+try {
+  const response = await axios.get('/?id=example');
+  ...
+} finally {
+  console.log('finally');
+}
+```
+
+✔️ Correct Usage:
+
+```javascript
+
+```javascript
+if (true) {
+  console.log('true');
+} else {
+  console.log('false');
+}
+```
+
+```javascript
+if (true && str.length > 1) {
+  console.log('true');
+} else if (true && str.length === 1) {
+  console.log('false');
+}
+```
+
+```javascript
+try {
+  const response = await axios.get('/?id=example');
+  ...
+} catch {
+  console.log('failed');
+}
+```
+
+```javascript
+try {
+  const response = await axios.get('/?id=example');
+  ...
+} finally {
+  console.log('finally');
+}
+```
+
+</details>
+
 ### Console statements
 
 Console statements should be removed before creating a pull request. They can be useful for debugging, but console statements lower SEO and can give 3rd parties information that could be harmful to our product.
