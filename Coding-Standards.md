@@ -450,3 +450,81 @@ import HelloWorld from '../components/HelloWorld';
 ## Nest.js standards
 
 The following standards are specific to Nest.js applications.
+
+### Interface name prefix
+
+Interfaces should not start with the commonly used interface abbreviation "I". See usage below.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```typescript
+export interface IUser {
+  id: string;
+  ...
+}
+```
+
+✔️ Correct Usage:
+
+``` typescript
+export interface User {
+  id: string;
+  ...
+}
+```
+
+</details>
+
+### Explicit Any
+
+You are highly encouraged to avoid using the `any` type whenever possible. `any` removes intellisense and can make it more difficult to catch errors in the compiler. Often, type issues aren't caught until runtime.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```typescript
+add = (a: any, b: any) => a + b;
+```
+
+✔️ Correct Usage:
+
+``` typescript
+add = (a: number, b: number) => a + b;
+```
+
+</details>
+
+### Explicit return types
+
+You are required to use return types in the service layer. This is only being used here as a learning mechanism to gain familiarity with TypeScript. You are not required to use return types in the controller layer, as the only interaction you should have with those functions directly is in the tests.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```typescript
+@Injectable()
+export class CalculatorService {
+  add = (a: number, b: number) => a + b;
+}
+```
+
+✔️ Correct Usage:
+
+``` typescript
+@Injectable()
+export class CalculatorService {
+  add = (a: number, b: number): number => a + b;
+}
+```
+
+</details>
