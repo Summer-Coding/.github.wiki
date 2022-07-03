@@ -1,4 +1,4 @@
-# Coding Standards
+# Summer-Coding Standards
 
 Coding standards help keep code bases looking and feeling similar across all repositories. It is important that when someone looks at one section of code, they feel like it was written using the same standards as another portion of the code base.
 
