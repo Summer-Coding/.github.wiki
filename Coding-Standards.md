@@ -151,3 +151,74 @@ const func = () => {
 ```
 
 </details>
+
+### Console statements
+
+Console statements should be removed before creating a pull request. They can be useful for debugging, but console statements lower SEO and can give 3rd parties information that could be harmful to our product.
+
+### No Eval
+
+`eval()` statements _must_ be removed before creating a pull request. Eval statements allow bad actors to pass any JavaScript statements with the privileges of the caller. See [Mozilla's documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval#never_use_eval!) for more information.
+
+## React standards
+
+### Dangerously set HTML
+
+_Do not use `dangerouslySetInnerHTML()`._ Depending on the usage, this can allow bad actors to run JavaScript statements in the client or even run code in the server.
+
+### Importing React
+
+Always import react in any file that uses a react component. This import should also be the very first line in the file. This allows other developers to immediately know that they are looking at a react component by looking at a file that contains at least one react component.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```javascript
+// missing import
+const HelloWorld = () => (
+  <p>Hello world!</p>
+)
+```
+
+```javascript
+// no react component
+import React from 'react';
+
+const add = (a, b) => { return a + b; };
+```
+
+``` javascript
+import cn from 'classnames';
+// not first import
+import React from 'react';
+
+const HelloWorld = ({className}) => (
+  <p className={cn('bold', className)}>
+    Hello world!
+  </p>
+)
+```
+
+✔️ Correct Usage:
+``` javascript
+// import on first line
+import React from 'react';
+import cn from 'classnames';
+
+const HelloWorld = ({className}) => (
+  <p className={cn('bold', className)}>
+    Hello world!
+  </p>
+)
+```
+
+```javascript
+// no react component = no import
+
+const add = (a, b) => { return a + b; };
+```
+
+</details>
