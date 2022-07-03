@@ -12,6 +12,9 @@ These are the standards that everything in TypeScript, JavaScript, React, and Ne
 
 Prefer single quotation marks over double quotation marks. This is the most common preference of JavaScript/TypeScript developers.
 
+<details>
+<summary>Usage</summary>
+
 ❌ Incorrect usage:
 
 `const str = "hello world!"`
@@ -26,9 +29,14 @@ Prefer single quotation marks over double quotation marks. This is the most comm
 
 ```const backTicks = `He said ${str}` ```
 
+</details>
+
 ### Trailing Comma
 
 Arrays/lists/object properties split over separate lines will have a comma on every line (including the last line). This allows any later edits done to arrays, lists, and object properties to be done without looking for a missing comma.
+
+<details>
+<summary>Usage</summary>
 
 ❌ Incorrect Usage:
 
@@ -76,9 +84,14 @@ const obj = {
 };
 ```
 
+</details>
+
 ### Semi
 
 Always prefer using semi colons wherever possible. Removing colons can sometimes have unintended and extremely difficult to debug errors/issues.
+
+<details>
+<summary>Usage</summary>
 
 ❌ Incorrect Usage:
 
@@ -90,7 +103,12 @@ Always prefer using semi colons wherever possible. Removing colons can sometimes
 `const obj = { name: 'Name' };`
 `const func = () => { console.log('hi!'); };`
 
+</details>
+
 ### Arrow Parentheses
+
+<details>
+<summary>Usage</summary>
 
 Prefer using arrow parentheses, even when unnecessary. This keeps all arrow parentheses looking the same across the board.
 
@@ -102,9 +120,14 @@ Prefer using arrow parentheses, even when unnecessary. This keeps all arrow pare
 
 `const func = ((res) => { console.log(res) }; );`
 
+</details>
+
 ### Tab Width
 
 Tab width in all projects is 2 spaces. This keeps nested code blocks closer to the left, which makes code easier to read on smaller screens.
+
+<details>
+<summary>Usage</summary>
 
 ❌ Incorrect Usage:
 
@@ -121,3 +144,5 @@ const func = () => {
   console.log('hi!');
 };
 ```
+
+</details>
