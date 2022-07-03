@@ -152,6 +152,49 @@ const func = () => {
 
 </details>
 
+### Curly Brace Spacing
+
+Curly braces need space! This is for readability and common practice. The one exception is HTML and React component properties. See usage for more details.
+
+<details>
+<summary>Usage</summary>
+<br />
+
+❌ Incorrect Usage:
+
+```javascript
+import {Button} from 'reactstrap';
+```
+
+```javascript
+const HelloWorld = ({className}) => (
+  <p className={className}>Hello World!</p>
+)
+```
+```javascript
+const obj = {name='Name'};
+```
+
+✔️ Correct Usage:
+
+```javascript
+import { Button } from 'reactstrap';
+```
+
+```javascript
+const HelloWorld = ({ className }) => ( // notice that the property here has space
+  <p className={className}> // ✔️ this is the one exception - HTML and React property assignments do not require breathing space.
+    Hello World!
+  </p>
+)
+```
+
+```javascript
+const obj = { name='Name' };
+```
+
+</details>
+
 ### No vars
 
 Prefer `const` and `let` over `var`. This follows most recent standards of both JavaScritp and TypeScript (ES6+).
