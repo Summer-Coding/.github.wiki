@@ -314,9 +314,50 @@ const HelloWorld = () => (
 ```
 
 ✔️ Correct Usage:
+
 ``` javascript
 // file name is also HellWorld.jsx
 
+import React from 'react';
+
+const HelloWorld = () => (
+  <p>Hello world!</p>
+)
+```
+
+</details>
+
+### Component Definition
+
+React components should always be arrow function components. This is follows most recent JSX standards.
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```javascript
+import React from 'react';
+
+class HelloWorld extends React.Component {
+  render() {
+    return <p>Hello world!</p>;
+  }
+}
+```
+
+```javascript
+import React from 'react';
+
+function HelloWorld () (
+  <p>Hello world!</p>
+)
+```
+
+✔️ Correct Usage:
+
+``` javascript
 import React from 'react';
 
 const HelloWorld = () => (
