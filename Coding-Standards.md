@@ -152,6 +152,37 @@ const func = () => {
 
 </details>
 
+### No vars
+
+Prefer `const` and `let` over `var`. This follows most recent standards of both JavaScritp and TypeScript (ES6+).
+
+<details>
+<summary>Usage</summary>
+<br/>
+
+❌ Incorrect Usage:
+
+```javascript
+var func = () => {
+  console.log('hi!');
+};
+```
+
+✔️ Correct Usage:
+
+```javascript
+const func = () => {
+  console.log('hi!');
+};
+```
+
+```javascript
+let str = 'Hello';
+str + `${str} world!`;
+```
+
+</details
+
 ### Console statements
 
 Console statements should be removed before creating a pull request. They can be useful for debugging, but console statements lower SEO and can give 3rd parties information that could be harmful to our product.
